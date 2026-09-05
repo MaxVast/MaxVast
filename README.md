@@ -4,9 +4,9 @@
 
 - 🔭 I'm looking for a freelance job
 - 📚 I'm a PHP and blockchain teacher at <a href="https://www.enigma-school.com/" target="blank">ENIGMA-SCHOOL</a>
-- 🌱 I’m currently learning <a href="https://www.rust-lang.org/" target="blank">**RUST**</a> & <a href="https://go.dev/" target="blank">**Golang**</a>
+- 🌱 I’m currently learning <a href="https://go.dev/" target="blank">**Golang**</a> & Ops
 - 👯 I’m looking to collaborate on **projects**
-- 💬 Ask me about **PHP/Symfony, API PLATFORM, Solidity, Hardhat, Javascript, VueJs, NextJs, RUST and GOLANG**
+- 💬 Ask me about **PHP/Symfony, API PLATFORM, Solidity, Hardhat, Javascript, VueJs, ReactJs and GOLANG**
 - 📄 My experiences :
     - [My linkedin](https://www.linkedin.com/in/maxence-vast-3b5509b2/)
     - [French Blockchain Certification](https://certificate.bcdiploma.com/check/BA459C42FC93266BBA38C7939187BF67AEF6BFA9B695F9F90CA3F03771128853aW1ZSnVVa1JrNFgrd1Eyak4wRG1BU0o2VnhnaEx0S0NDTzB5WnJWS2hmV2J0Snl5)
@@ -20,6 +20,7 @@
 
 <h3 align="left">Languages and Tools :</h3>
 <div align="left">
+<a href="https://kubernetes.io/" target="blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Kubernetes_logo_without_workmark.svg/120px-Kubernetes_logo_without_workmark.svg.png" alt="rust" width="40" height="40"/></a>
 <a href="https://www.rust-lang.org/" target="blank"><img src="https://www.rust-lang.org/static/images/rust-logo-blk.svg" alt="rust" width="40" height="40"/></a>
 <a href="https://soliditylang.org/" target="blank"><img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Solidity_logo.svg" alt="solidity" width="40" height="40"/></a>
 <a href="https://hardhat.org/" target="blank"><img src="https://user-images.githubusercontent.com/176499/96893278-ebc67580-1460-11eb-9530-d5df3a3d65d0.png" alt="hardhat" width="15%" height="auto"/></a> 
