@@ -10,9 +10,6 @@
 - 📄 My experiences :
     - [My linkedin](https://www.linkedin.com/in/maxence-vast-3b5509b2/)
     - [French Blockchain Certification](https://certificate.bcdiploma.com/check/BA459C42FC93266BBA38C7939187BF67AEF6BFA9B695F9F90CA3F03771128853aW1ZSnVVa1JrNFgrd1Eyak4wRG1BU0o2VnhnaEx0S0NDTzB5WnJWS2hmV2J0Snl5)
-      
-- 📄 Education Platform Web3 :
-    - [My profil learnweb3.io](https://learnweb3.io/u/MaxVst/)
 - 📫 How to reach me :
     - **[My linkedin](https://www.linkedin.com/in/maxence-vast-3b5509b2/)**
 
@@ -41,16 +38,16 @@
 </div>
 <br/>
 
-<div align="center">
-    <!--<img align="left" src="https://github-readme-stats.vercel.app/api?username=MaxVast&show_icons=true&locale=en&hide=contribs&rank_icon=github&theme=cobalt&hide_border=true" alt="max-vast-stats" />
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxVast&layout=compact&theme=cobalt&hide_border=true" alt="max-vast-stats" /></p>-->
+<!--<div align="center">
+    <img align="left" src="https://github-readme-stats.vercel.app/api?username=MaxVast&show_icons=true&locale=en&hide=contribs&rank_icon=github&theme=cobalt&hide_border=true" alt="max-vast-stats" />
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxVast&layout=compact&theme=cobalt&hide_border=true" alt="max-vast-stats" /></p>
     
-<p align="left">
+    <p align="left">
         <a href="https://certificate.bcdiploma.com/check/BA459C42FC93266BBA38C7939187BF67AEF6BFA9B695F9F90CA3F03771128853aW1ZSnVVa1JrNFgrd1Eyak4wRG1BU0o2VnhnaEx0S0NDTzB5WnJWS2hmV2J0Snl5" rel="noreferrer">
             <img src="https://bafybeibwkktgym6eg3fbeedffd2aduopukhqfgb6kg7cccufg6ha7izvra.ipfs.nftstorage.link/badge_alyra.png" alt="Badge alyra" width="150px" height="auto" />
         </a>
     </p>
-</div>
+</div>-->
 
 
 
