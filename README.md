@@ -3,7 +3,6 @@
 <h3 align="center">I am a developer, passionate about Ops, Blockchain and technology from France !</h3>
 
 - 🔭 I'm looking for a freelance job
-- 📚 I'm a PHP and blockchain teacher at <a href="https://www.enigma-school.com/" target="blank">ENIGMA-SCHOOL</a>
 - 🌱 I’m currently learning <a href="https://go.dev/" target="blank">**Golang**</a>, <a href="https://kubernetes.io/" target="blank">**Kubernetes**</a>, <a href="https://helm.sh/" target="blank">**Helm**</a> & <a href="https://developer.hashicorp.com/terraform/install" target="blank">**Terraform**</a>
 - 👯 I’m looking to collaborate on **projects**
 - 💬 Ask me about **PHP/Symfony, API PLATFORM, Solidity, Hardhat, Javascript, VueJs, ReactJs and GOLANG**
